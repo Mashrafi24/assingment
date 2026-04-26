@@ -1,5 +1,7 @@
 class Vehicle{ //class name Vehicle
-    private String brand;           // instance variable brand
+   
+     // instance variable brand
+    private String brand;          
     private String color;
     Vehicle(String brand, String color) {
         this.brand = brand;              // constructor to initialize
